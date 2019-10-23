@@ -3,7 +3,7 @@ Welcome to the GitHub_SergioGarcia_2A wiki!
 ## Templates
 
 
--  [Wiki Page](wiki_templates_page): This is the **wrapper**
+-  [Wiki Page](https://www.tebeosfera.com/T3content/img/T3_series/5/2/marsupilami_franquin_1952.jpg): This is the **wrapper**
    template that contains the header, sidebar and navigation.
 -  [Wiki Article](wiki_templates_article): Displays the article
    and a list of its assigned categories.
